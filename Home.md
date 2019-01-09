@@ -1,28 +1,14 @@
-Welcome to the `Live streaming of Automotive devices data using Custom Widgets within Cognos dashboard` wiki!
+# Real-time streaming Dashboard for Automotive devices data using Custom Widgets
 
 
-> Use this file to gather the content required for the pattern overview. Copy this draft-patten-template.md file, replace with your own content for each of the sections below, and attach your file to the GitHub tracking issue for your pattern.
-
-> For full details on requirements for each section, see "Write a code pattern overview" on w3 Developer: [https://w3.ibm.com/developer/documentation/write-code-pattern-overview/](https://w3.ibm.com/developer/documentation/write-code-pattern-overview/)
-
-# Short title
-
-> Provide a suggested short title with a maximum of 10 words. The short title must start with a task- or goal-oriented verb; for example, "Build" "Create" "Detect" "Analyze" "Implement" "Write". You can include technologies (e.g. "blockchain"), but no product names.
-
-Build a chatbot
-
-# Long title
-
-> Expand on the short title, focusing on open source or generic tools and programs. Include IBM product names only if that product is required in the pattern and cannot be substituted.
-
-Build an AI powered chatbot with Watson Assistant
+# Real-time(Live) streaming of Automotive devices data using Custom Widgets within Cognos Dashboard
 
 # Author
 
-> Provide names and IBM email addresses.
+* [Srikanth Manne](https://www.linkedin.com/in/srikanth-manne-3a3577b7/) 
+* [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari) 
+* [Jeremiah Joseph](https://www.linkedin.com/in/jeremiah-joseph-8a954a1/)
 
-* IBMer1 <ibmer2@ibm.com>
-* IBMer2 <ibmer2@ibm.com>
 
 # URLs
 
@@ -41,6 +27,8 @@ Build an AI powered chatbot with Watson Assistant
 
 # Summary
 
+Cognos Analytics 11.1 is going to be a game changer! There, we said it… In the first major Cognos Analytics release in 3 years, not only does 11.1 offer huge functional improvements and new features, but it introduces real AI to your BI too.
+
 > Expand on the long-title and provide context; This summary of the pattern will help the audience decide whether they should keep reading. The summary will be used to create the meta-description and excerpt, so be concise (2-3 sentences) and use keywords throughout.
 
 > *Write 2-3 short sentences.*
@@ -57,6 +45,9 @@ Build an AI powered chatbot with Watson Assistant
 # Description
 
 > Tell the story of your code pattern: describe the problem and who might encounter it; why is your pattern the right way to overcome the challenge? Highlight interesting code features and wherever possible, describe real-world situations where a developer will benefit from using the pattern. DO NOT include detailed technical steps, instructions, and commands; they will be provided in the readme file for your code.
+
+The key challenge is to give each and every user — be it data scientist, business analyst or non-specialist — more power to perform relevant analysis in a way that ties back to organizational objectives. Cognos Analytics accelerates this process, shortening each user’s journey from simple to sophisticated analytics, ultimately allowing both business users and IT pros to harness data to explore the unknown, identify novel relationships in data, get a deeper understanding of outcomes and challenge the status quo.
+
 
 > *Write 3-4 paragraphs.*
 
