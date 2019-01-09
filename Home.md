@@ -1,4 +1,4 @@
-Welcome to the cognos-dancing-dashboard wiki!
+Welcome to the `Live streaming of Automotive devices data using Custom Widgets within Cognos dashboard` wiki!
 
 
 > Use this file to gather the content required for the pattern overview. Copy this draft-patten-template.md file, replace with your own content for each of the sections below, and attach your file to the GitHub tracking issue for your pattern.
