@@ -14,9 +14,8 @@
 
 ### Github repo
 
-> "Get the code": Provide the link to GitHub repo for the code.
-
-* GitHub URL
+> "Get the code": 
+* https://github.com/IBM/cognos-dancing-dashboard/
 
 ### Other URLs
 
