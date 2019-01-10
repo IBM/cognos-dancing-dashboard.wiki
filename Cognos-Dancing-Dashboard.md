@@ -100,7 +100,3 @@ The steps will show you how to:
 
 Real-time (or) Live streaming of Automotive device's data using Custom Widgets within Cognos Dashboard is quite useful for automobile (or) a manufacturing industry, where a plant engineer by looking at the live streaming dashboard can take instant decisions of whether to bring the devices down for maintenance yes/no based on the live metrics such as pressure/temperature/vibrations. From the traditional Cognos analytics (previous to 11.0.x version) dashboard, it was **NOT** possible to show the volatility and the non-volatile data in a single dashboard. Meaning, the real-time data display was not possible directly. Now, with the latest features of Cognos Analytics 11.x, custom widgets can be built to display volatile data and custom widgets can be used through Extensions in Cognos Dashboards. It shows a dancing chart, that captures volatile data and incrementally updates itself. 
 
- 
-> Every pattern must have an announcement post that introduces it. The announcement should explain why the pattern is important or useful. The announcement is an invitation to try the pattern; you can expand on why you created the pattern, discuss any challenges that you overcame, or expand on the technologies that you're using.
-
-> *Announcements should be at least 2-3 paragraphs*
