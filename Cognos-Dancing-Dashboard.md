@@ -1,12 +1,13 @@
 # Real-time streaming Dashboard for Automotive devices data using Custom Widgets
-
+# Live streaming of devices data using custom widgets within Cognos Dashboard
 
 # Real-time(Live) streaming of Automotive devices data using Custom Widgets within Cognos Dashboard
 
 # Author
 
-* [Srikanth Manne](https://www.linkedin.com/in/srikanth-manne-3a3577b7/) 
+
 * [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari) 
+* [Srikanth Manne](https://www.linkedin.com/in/srikanth-manne-3a3577b7/) 
 * [Jeremiah Joseph](https://www.linkedin.com/in/jeremiah-joseph-8a954a1/)
 
 
