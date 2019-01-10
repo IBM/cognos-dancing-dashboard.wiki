@@ -26,8 +26,7 @@
 
 # Summary
 
-IBM Cognos Analytics integrates reporting, modeling, analysis, dashboards, stories, and event management so that you can understand your organisation data, and make effective business decisions. In the Automobile manufacturing Industry, one of the key challenging tasks is to monitor the devices and taking an accurate decision of bringing them for planned or un-planned maintenance. From the traditional Cognos analytics (previous to 11.x version) dashboard, it was NOT possible to show the volatility and the non-volatile data in a single dashboard. Meaning, the real-time data display was not possible directly. Now with the latest features of Cognos Analytics 11.x, custom widgets can be built to display volatile data and custom widgets can be used through Extensions in Cognos Dashboards.
-
+This code pattern demonstrates to build a Cognos add-on to consume highly volatile streaming (real-time) data. From the traditional Cognos analytics (previous to 11.0.x version) dashboard, it was **NOT** possible to show the volatility and the non-volatile data in a single dashboard. Meaning, the real-time data display was not possible directly. Now, with the latest features of Cognos Analytics 11.x, custom widgets can be built to display volatile data and custom widgets can be used through Extensions in Cognos DashboardsIt shows a dancing chart, that captures volatile data and incrementally updates itself. 
 # Technologies
 
 
@@ -45,33 +44,34 @@ IBM Cognos Analytics integrates reporting, modeling, analysis, dashboards, stori
 
 # Description
 
-> Tell the story of your code pattern: describe the problem and who might encounter it; why is your pattern the right way to overcome the challenge? Highlight interesting code features and wherever possible, describe real-world situations where a developer will benefit from using the pattern. DO NOT include detailed technical steps, instructions, and commands; they will be provided in the readme file for your code.
+This pattern demonstrates displaying live-insights of the devices health metrics from Cognos Dashboard. In the Automobile manufacturing Industry, one of the key challenging tasks is to monitor the devices and taking an accurate decision of bringing them for planned or un-planned maintenance.
+This code pattern makes the developer job easy as we are providing the code which can be forked, and with minor changes one can start using in their Cognos application. Use the java script code which is hosted on gitHub. 
 
-The key challenge is to give each and every user — be it data scientist, business analyst or non-specialist — more power to perform relevant analysis in a way that ties back to organizational objectives. Cognos Analytics accelerates this process, shortening each user’s journey from simple to sophisticated analytics, ultimately allowing both business users and IT pros to harness data to explore the unknown, identify novel relationships in data, get a deeper understanding of outcomes and challenge the status quo.
+The dashboard displays both volatile and non-volatile data. Meaning, the static data is being read from the json spec (can also be read from any traditional database but for this pattern we restricted to read from json spec) and the real-time data is being read from the json spec through a random number generator (which can be read from IoT device data through REST APIs). This dashboard is primarily useful for Automobile Industry (or) a manufacturing unit's, where a plant engineer monitors the devices in real-time. For example, if any of these metrics (or) the combinations of the metrics (Pressure/Temperature/Vibration) go beyond the threshold points, then the plant engineer would take a call to bring devices down for maintenance.
 
+In Automobile manufacturing unit, a plant engineer's job is to continuously monitor the devices health and keep them intact. It is quite a tedious job for him to monitor constantly those devices and take a call to bring the devices down for maintenance. When there is a corrective maintenance task, where equipment is repaired or replaced after wear, malfunction or break down, at that moment going for maintenance is a fair ask. But, if there is preventive/predictive maintenance required based on the previous break down activities, the system/models would have predicted for the device to bring down for maintenance. However, if you really look at the live (real-time) metrics of the devices, he would notice that devices health is absolutely fine and intact, and the plant engineer would not go to an unnecessary (overhead) maintenance. In order to see such live/real-time metrics from the Cognos dashboard, it is not a straight way to build. This code pattern helps us to achieve this functionality with the help of Custom widgets which is built using d3 and js(java scripts).
 
-> *Write 3-4 paragraphs.*
 
 # Flow
 
-> Provide a draft architecture diagram followed by the flow steps; the architecture diagram needs to show a complete set of people, components, and technologies covered by your pattern; add numbers to the diagram that correspond with the written flow steps. The flow steps provide the  details of what happens at each stage, and the tasks performed by each component or technology; these are not steps to reproduce the code, but a description of the architecture of the code.
+![CDB_Cognos](https://github.com/IBM/cognos-dancing-dashboard/blob/master/images/DD_Flow.jpg)
 
-> Upload a draft architecture diagram to this issue. Remember to include numbers in the diagram to represent the flow steps that you provide below the diagram. A graphic designer will use your draft to create the production-ready image.
-
-1. Flow step 1
-2. Flow step 2
-3. Flow step 3
-
+1. Develop the code (includes spec.json, js, css, Images) to build Cognos Custom Widget (Extensions).
+2. Bundle the code as a zip file.
+3. Upload the zipped files into Cognos using Extensions.
+4. Use the built custom widget into Cognos Dashboard.
+ 
 # Instructions
 
-> Provide the high-level technical steps that a developer will complete in the pattern (the details for these steps will appear in the readme file). For example, if the developer needs to install and configure a program, step one might be "Download the code from GitHub" and step 2 might be "Configure the code on your local drive." You would provide the full technical details on how to configure the code in the readme file.
+> Find the detailed steps for this pattern in the [readme file](https://github.com/IBM/cognos-dancing-dashboard/blob/master/README.md) 
+The steps will show you how to:
 
-> Find the detailed steps for this pattern in the [readme file](<URL for the README.md file in your GitHub repo>). The steps will show you how to:
+1. [Get the code](#1-get-the-code)
+2. [Upload the zipped files into Cognos using Custom Widgets](#2-upload-the-zipped-files-into-cognos-using-custom-widgets)
+3. [Create a Dashboard to use the built Custom Widget](#3-create-a-dashboard-to-use-the-built-custom-widget)
+4. [Run the Dashboard](#4-run-the-dashboard)
+5. [Analyze the Dashboard](#5-analyze-the-dashboard)
 
-1. Step 1
-2. Step 2
-3. Step 3
-4. Step 4
 
 # Components and services
 
