@@ -26,20 +26,22 @@
 
 # Summary
 
-Cognos Analytics 11.1 is going to be a game changer! There, we said it… In the first major Cognos Analytics release in 3 years, not only does 11.1 offer huge functional improvements and new features, but it introduces real AI to your BI too.
-
-> Expand on the long-title and provide context; This summary of the pattern will help the audience decide whether they should keep reading. The summary will be used to create the meta-description and excerpt, so be concise (2-3 sentences) and use keywords throughout.
-
-> *Write 2-3 short sentences.*
+IBM Cognos Analytics integrates reporting, modeling, analysis, dashboards, stories, and event management so that you can understand your organisation data, and make effective business decisions. In the Automobile manufacturing Industry, one of the key challenging tasks is to monitor the devices and taking an accurate decision of bringing them for planned or un-planned maintenance. From the traditional Cognos analytics (previous to 11.x version) dashboard, it was NOT possible to show the volatility and the non-volatile data in a single dashboard. Meaning, the real-time data display was not possible directly. Now with the latest features of Cognos Analytics 11.x, custom widgets can be built to display volatile data and custom widgets can be used through Extensions in Cognos Dashboards.
 
 # Technologies
 
-> Provide the broad categories of technology used or demonstrated in your pattern. IBM Developer uses a standard list of essential and trending technologies identified by OMs, editors, and stakeholders. The first technology that you list will be considered the primary technology.
 
-> To view all components see [https://developer.ibm.com/technologies/](https://developer.ibm.com/technologies/).
+* [Analytics](https://developer.ibm.com/code/technologies/analytics/): Analytics delivers the value of data for the enterprise.
 
-* Technology1
-* Technology2
+* [JavaScript](https://www.w3schools.com/js/) - Develop forms to capture user inputs, later these forms can be imported to Cognos dashboards.
+
+* [d3js](https://d3js.org/) - Develop charts like pie, bar, or some fancy charts sunburst etc which can later be imported to Cognos application.
+
+* [Cognos Analytics](https://public.dhe.ibm.com/software/data/sw-library/analytics/smart-papers/cognos-analytics/) - On-Prim version of Cognos 11.0.x or SaaS offering of Cognos 11.0.x.
+
+* [Business intelligence (BI)](https://www.gartner.com/it-glossary/business-intelligence-bi/) is a technology-driven process for analyzing data and presenting actionable information to help executives, managers and other corporate end users make informed business decisions.
+
+
 
 # Description
 
