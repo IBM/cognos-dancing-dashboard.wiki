@@ -1,7 +1,6 @@
-# Real-time streaming Dashboard for Automotive devices data using Custom Widgets
-# Live streaming of devices data using custom widgets within Cognos Dashboard
+# Live streaming of device's data using custom widgets within Cognos Dashboard
 
-# Real-time(Live) streaming of Automotive devices data using Custom Widgets within Cognos Dashboard
+# Real-time (or) Live streaming of Automotive device's data using Custom Widgets within Cognos Dashboard
 
 # Author
 
@@ -19,8 +18,6 @@
 * https://github.com/IBM/cognos-dancing-dashboard/
 
 ### Other URLs
-
-> "View the demo": Provide the link to YouTube video of a recorded demo of the pattern. This is STRONGLY recommended. If you have other videos of demos or running apps, describe them here and add the URL below.
 
 * Video URL
 * Demo URL
