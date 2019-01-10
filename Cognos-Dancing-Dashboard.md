@@ -27,16 +27,11 @@
 # Summary
 
 This code pattern demonstrates to build a Cognos add-on to consume highly volatile streaming (real-time) data. From the traditional Cognos analytics (previous to 11.0.x version) dashboard, it was **NOT** possible to show the volatility and the non-volatile data in a single dashboard. Meaning, the real-time data display was not possible directly. Now, with the latest features of Cognos Analytics 11.x, custom widgets can be built to display volatile data and custom widgets can be used through Extensions in Cognos DashboardsIt shows a dancing chart, that captures volatile data and incrementally updates itself. 
+
+
 # Technologies
 
-
 * [Analytics](https://developer.ibm.com/code/technologies/analytics/): Analytics delivers the value of data for the enterprise.
-
-* [JavaScript](https://www.w3schools.com/js/) - Develop forms to capture user inputs, later these forms can be imported to Cognos dashboards.
-
-* [d3js](https://d3js.org/) - Develop charts like pie, bar, or some fancy charts sunburst etc which can later be imported to Cognos application.
-
-* [Cognos Analytics](https://public.dhe.ibm.com/software/data/sw-library/analytics/smart-papers/cognos-analytics/) - On-Prim version of Cognos 11.0.x or SaaS offering of Cognos 11.0.x.
 
 * [Business intelligence (BI)](https://www.gartner.com/it-glossary/business-intelligence-bi/) is a technology-driven process for analyzing data and presenting actionable information to help executives, managers and other corporate end users make informed business decisions.
 
@@ -64,6 +59,7 @@ In Automobile manufacturing unit, a plant engineer's job is to continuously moni
 # Instructions
 
 > Find the detailed steps for this pattern in the [readme file](https://github.com/IBM/cognos-dancing-dashboard/blob/master/README.md) 
+
 The steps will show you how to:
 
 1. [Get the code](#1-get-the-code)
@@ -75,36 +71,26 @@ The steps will show you how to:
 
 # Components and services
 
-> List all components and services that play a prominent role in your pattern. Components are IBM products, any open source project, or solutions that are NOT IBM Cloud Services. Services are services available in the IBM Cloud (public) Catalog.
+* [JavaScript](https://www.w3schools.com/js/) - Develop forms to capture user inputs, later these forms can be imported to Cognos dashboards.
 
-> To view all components see [http://developer.ibm.com/components](http://developer.ibm.com/components).
+* [d3js](https://d3js.org/) - Develop charts like pie, bar, or some fancy charts sunburst etc which can later be imported to Cognos application.
 
-> To view services, see [https://console.bluemix.net/catalog/](https://console.bluemix.net/catalog/)
+* [Cognos Analytics](https://public.dhe.ibm.com/software/data/sw-library/analytics/smart-papers/cognos-analytics/) - On-Prim version of Cognos 11.0.x or SaaS offering of Cognos 11.0.x.
 
-* Component1
-* Component2
-* Service 1
-* Service 2
 
 # Runtimes
 
-> Indicate languages or environments your pattern code requires, if applicable. (java, javascript/node, .net, swift, go, php, python, ruby, etc.)
+* [Cognos Analytics](https://public.dhe.ibm.com/software/data/sw-library/analytics/smart-papers/cognos-analytics/) - On-Prim version of Cognos 11.0.x or SaaS offering of Cognos 11.0.x.
 
-* Runtime1
 
 # Related IBM Developer content
 
-> List any IBM Developer resources that are closely related to this pattern, such as other patterns, blog posts, tutorials, etc..
+* N/A
 
-* [title](url): description
-* [title](url): description
 
 # Related links
 
-> Provide any non-IBM Developer resources that you need to link to that are NOT components or services
-
-* [title](url): description
-* [title](url): description
+* N/A
 
 # Announcement
 > Every pattern must have an announcement post that introduces it. The announcement should explain why the pattern is important or useful. The announcement is an invitation to try the pattern; you can expand on why you created the pattern, discuss any challenges that you overcame, or expand on the technologies that you're using.
