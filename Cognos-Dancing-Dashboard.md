@@ -1,7 +1,7 @@
+# Short Title
+# Cognos Dancing Dashboard
 
-# Live streaming of device's data using custom widgets within Cognos Dashboard
-
-
+# Long Title
 # Real-time (or) Live streaming of Automotive device's data using Custom Widgets within Cognos Dashboard
 
 # Author
