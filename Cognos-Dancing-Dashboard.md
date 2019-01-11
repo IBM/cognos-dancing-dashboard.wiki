@@ -91,7 +91,7 @@ The steps will show you how to:
 
 # Related IBM Developer content
 
-* N/A
+* [Cognos-Analytics](https://www.ibm.com/communities/analytics/cognos-analytics-blog/video-an-overview-of-cognos-analytics/)
 
 
 # Related links
