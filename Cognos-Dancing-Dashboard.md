@@ -27,8 +27,9 @@ Real-time (or) Live streaming of Automotive device's data using Custom Widgets w
 
 ### Other URLs
 
-* Video URL
 * Demo URL
+
+[![](http://img.youtube.com/vi/234fz-UwPKY/0.jpg)](https://youtu.be/234fz-UwPKY)]
 
 # Summary
 
