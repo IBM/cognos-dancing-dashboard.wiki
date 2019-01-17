@@ -32,7 +32,7 @@ Real-time (or) Live streaming of Automotive device's data using Custom Widgets w
 
 # Summary
 
-This code pattern demonstrates to build a Cognos add-on to consume highly volatile streaming (real-time) data. From the traditional Cognos analytics (previous to 11.0.x version) dashboard, it was **NOT** possible to show the volatility and the non-volatile data in a single dashboard. Meaning, the real-time data display was not possible directly. Now, with the latest features of Cognos Analytics 11.x, custom widgets can be built to display volatile data and custom widgets can be used through Extensions in Cognos DashboardsIt shows a dancing chart, that captures volatile data and incrementally updates itself. 
+This code pattern demonstrates to build a Cognos add-on to consume highly volatile streaming (real-time) data. From the traditional Cognos analytics (previous to 11.0.x version) dashboard, it was **NOT** possible to show the volatility and the non-volatile data in a single dashboard. Meaning, the real-time data display was not possible directly. Now, with the latest features of Cognos Analytics 11.x, custom widgets can be built to display volatile data and custom widgets can be used through Extensions in Cognos Dashboards. It shows a dancing chart, that captures volatile data and incrementally updates itself. 
 
 
 # Technologies
