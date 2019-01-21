@@ -92,7 +92,7 @@ The steps will show you how to:
 
 # Related IBM Developer content
 
-* [Cognos-Analytics](https://www.ibm.com/communities/analytics/cognos-analytics-blog/video-an-overview-of-cognos-analytics/)
+* [Invoke machine learning models dynamically](https://developer.ibm.com/announcements/use-cognos-custom-controls-to-display-real-time-ml-model-scores/)
 
 
 # Related links
